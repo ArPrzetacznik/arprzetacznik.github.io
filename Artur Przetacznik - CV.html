@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Artur Przetacznik — CV</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{
+    --navy:#12324f;
+    --navy-dark:#0b2338;
+    --accent:#2f7ba6;
+    --text:#242b30;
+    --muted:#5b6770;
+    --rule:#d8dee2;
+    --bg:#ffffff;
+    --chip-bg:#eef3f6;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:"Calibri","Segoe UI",Arial,Helvetica,sans-serif;
+    font-size:15px;
+    line-height:1.5;
+  }
+  .page{
+    max-width:850px;
+    margin:0 auto;
+    padding:40px 56px 56px;
+  }
+  header.cv-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    border-bottom:3px solid var(--navy);
+    padding-bottom:14px;
+    margin-bottom:18px;
+    gap:20px;
+  }
+  header.cv-header .name-block h1{
+    margin:0;
+    font-size:30px;
+    letter-spacing:0.5px;
+    color:var(--navy-dark);
+    font-weight:700;
+  }
+  header.cv-header .name-block .title{
+    margin-top:4px;
+    font-size:15.5px;
+    color:var(--accent);
+    font-weight:600;
+    letter-spacing:0.2px;
+  }
+  header.cv-header .contact-block{
+    text-align:right;
+    font-size:13px;
+    color:var(--muted);
+    line-height:1.75;
+    white-space:nowrap;
+  }
+  header.cv-header .contact-block a{
+    color:var(--muted);
+    text-decoration:none;
+  }
+  section{margin-bottom:20px;}
+  h2.section-title{
+    font-size:12.5px;
+    text-transform:uppercase;
+    letter-spacing:1.6px;
+    color:var(--navy);
+    font-weight:700;
+    margin:0 0 10px 0;
+    padding-bottom:4px;
+    border-bottom:1px solid var(--rule);
+  }
+  .summary{
+    font-size:14.5px;
+    color:var(--text);
+    margin:0;
+  }
+  .competencies{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:8px 16px;
+    padding:0;
+    margin:0;
+    list-style:none;
+  }
+  .competencies li{
+    font-size:13.5px;
+    padding-left:14px;
+    position:relative;
+    color:var(--text);
+  }
+  .competencies li::before{
+    content:"";
+    position:absolute;
+    left:0;
+    top:7px;
+    width:6px;
+    height:6px;
+    background:var(--accent);
+    border-radius:1px;
+  }
+  .job{margin-bottom:16px;}
+  .job:last-child{margin-bottom:0;}
+  .job-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    flex-wrap:wrap;
+    gap:4px 12px;
+  }
+  .job-title{
+    font-weight:700;
+    font-size:15px;
+    color:var(--navy-dark);
+  }
+  .job-dates{
+    font-size:12.5px;
+    color:var(--muted);
+    font-weight:600;
+    white-space:nowrap;
+  }
+  .job-company{
+    font-size:13.5px;
+    color:var(--accent);
+    font-weight:600;
+    margin-bottom:6px;
+  }
+  ul.bullets{
+    margin:4px 0 0 0;
+    padding-left:18px;
+  }
+  ul.bullets li{
+    margin-bottom:3px;
+    font-size:13.7px;
+  }
+  .two-col{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:24px;
+  }
+  .edu-item{margin-bottom:8px;}
+  .edu-item:last-child{margin-bottom:0;}
+  .edu-degree{font-weight:700;font-size:14px;color:var(--navy-dark);}
+  .edu-school{font-size:13px;color:var(--muted);}
+  .chip-list{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px 8px;
+  }
+  .chip{
+    background:var(--chip-bg);
+    color:var(--navy-dark);
+    font-size:12px;
+    padding:4px 10px;
+    border-radius:3px;
+    white-space:nowrap;
+  }
+  .lang-row{
+    display:flex;
+    gap:28px;
+    font-size:13.5px;
+  }
+  .lang-row .lang-name{font-weight:700;color:var(--navy-dark);}
+  .lang-row .lang-level{color:var(--muted);}
+  @media print{
+    body{font-size:13.5px;}
+    .page{padding:24px 34px;max-width:100%;}
+    a{color:inherit;text-decoration:none;}
+  }
+  @page{margin:14mm 16mm;}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="cv-header">
+    <div class="name-block">
+      <h1>ARTUR PRZETACZNIK</h1>
+      <div class="title">B2B Pre-Sales &amp; Technical Account Management Leader</div>
+    </div>
+    <div class="contact-block">
+      Warsaw, Poland<br>
+      +48 503 130 496<br>
+      <a href="mailto:a.przetacznik@gmail.com">a.przetacznik@gmail.com</a>
+    </div>
+  </header>
+
+  <section>
+    <h2 class="section-title">Profile</h2>
+    <p class="summary">
+      Results-driven B2B Pre-Sales and Technical Account Management leader with 7+ years at Samsung Electronics,
+      currently heading a team of Regional Technical Account Managers (RTAMs) across EMEA. Proven track record of
+      architecting sales-support strategy, scaling Proof-of-Concept frameworks, and driving cross-functional
+      initiatives that align regional execution with global KPIs. Skilled at building executive-level relationships,
+      mentoring high-performing teams, and translating complex enterprise mobility technology (Android, Samsung Knox)
+      into measurable business value for customers and partners.
+    </p>
+  </section>
+
+  <section>
+    <h2 class="section-title">Core Competencies</h2>
+    <ul class="competencies">
+      <li>B2B Pre-Sales Leadership</li>
+      <li>Technical Account Management</li>
+      <li>Team Leadership &amp; Mentoring</li>
+      <li>EMEA Sales Strategy &amp; Execution</li>
+      <li>PoC Scoping &amp; Delivery</li>
+      <li>KPI &amp; Performance Management</li>
+      <li>Enterprise Mobility (Android, Knox)</li>
+      <li>Customer Escalation Management</li>
+      <li>Cross-Functional Collaboration</li>
+      <li>Product Training &amp; Enablement</li>
+      <li>Public Speaking &amp; Event Management</li>
+      <li>C-Level Stakeholder Management</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="section-title">Professional Experience</h2>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Head of MX B2B Pre-Sales (RTAM) — Knox Cloud Solutions</span>
+        <span class="job-dates">Jul 2024 – Present</span>
+      </div>
+      <div class="job-company">Samsung Electronics · Warsaw, Poland</div>
+      <ul class="bullets">
+        <li>Lead and mentor a high-performing team of Regional Technical Account Managers, driving technical excellence and professional growth across EMEA.</li>
+        <li>Architected and implemented the EMEA sales-support strategy, defining support scope to optimize service delivery and customer satisfaction.</li>
+        <li>Spearheaded cross-functional initiatives to achieve and exceed global KPIs, aligning regional execution with corporate benchmarks.</li>
+        <li>Defined roles, responsibilities, and accountability metrics across the team to maximize operational efficiency.</li>
+        <li>Established frameworks for Proof of Concept (PoC) deployments, ensuring scoping aligned with diverse customer environments and business goals.</li>
+        <li>Partnered with regional sales subsidiaries to align technical support strategy with local sales targets and market requirements.</li>
+        <li>Directed planning, coordination, and execution of high-profile B2B events across Europe, strengthening brand presence and partner engagement.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Principal Regional Technical Account Manager</span>
+        <span class="job-dates">Apr 2022 – Jul 2024</span>
+      </div>
+      <div class="job-company">Samsung Electronics · Warsaw, Poland</div>
+      <ul class="bullets">
+        <li>Provided technical expertise on mobile solutions for Samsung enterprise customers across Europe.</li>
+        <li>Gathered requirements and led technical activities addressing customer-specific needs.</li>
+        <li>Supported Sales teams in creating and progressing sales opportunities; delivered technical presentations to customers and partners.</li>
+        <li>Delivered speeches and lectures, and provided on-site technical support at industry fairs and events.</li>
+        <li>Maintained strong relationships and direct contact with customers and partners.</li>
+        <li>Supported the Marketing department in planning and developing the B2B product portfolio.</li>
+        <li>Reported activities and outcomes to senior management.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-title">Support Account Manager</span>
+        <span class="job-dates">Jul 2019 – Apr 2022</span>
+      </div>
+      <div class="job-company">Samsung Electronics · Warsaw, Poland</div>
+      <ul class="bullets">
+        <li>Maintained relationships and direct contact with enterprise customers and partners, coordinating with third-party IT vendors.</li>
+        <li>Identified expansion opportunities through mobility assessments, strategy reviews, and maintenance reviews.</li>
+        <li>Educated customers on Samsung Android and Knox platform updates and their business value.</li>
+        <li>Delivered product training to customer and partner representatives, sharing technical and business knowledge.</li>
+        <li>Managed post-sales/maintenance service accounts, covering both technical and non-technical aspects.</li>
+        <li>Acted as customer advocate — resolving escalations, collecting Voice of Customer, and building the internal knowledge base.</li>
+        <li>Conducted on-site quarterly business and technical operational reviews.</li>
+        <li>Collaborated closely with Sales (C-level, directors, senior managers) and Pre-Sales teams to ensure smooth transitions and continuous support.</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="two-col">
+    <section>
+      <h2 class="section-title">Education</h2>
+      <div class="edu-item">
+        <div class="edu-degree">Management</div>
+        <div class="edu-school">Kozminski University, Warsaw</div>
+      </div>
+      <div class="edu-item">
+        <div class="edu-degree">Secondary Education — Mathematics/IT profile</div>
+        <div class="edu-school">Secondary School No. XXIV, Warsaw</div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Languages</h2>
+      <div class="lang-row">
+        <div><span class="lang-name">English</span><br><span class="lang-level">Fluent</span></div>
+        <div><span class="lang-name">Polish</span><br><span class="lang-level">Native</span></div>
+      </div>
+    </section>
+  </div>
+
+  <section>
+    <h2 class="section-title">Certifications &amp; Training</h2>
+    <div class="chip-list">
+      <span class="chip">PMI PMP — in progress</span>
+      <span class="chip">Android Enterprise Professional</span>
+      <span class="chip">Android Enterprise Associate</span>
+      <span class="chip">ITIL v3 Foundation</span>
+      <span class="chip">MS-20533: Implementing Microsoft Azure Infrastructure Solutions</span>
+      <span class="chip">MS-20346 / MS-70-346: Managing Office 365 Identities and Requirements</span>
+      <span class="chip">MS-70-366: Networking Fundamentals</span>
+      <span class="chip">Crisis Management</span>
+      <span class="chip">Emotional Intelligence in Communication</span>
+      <span class="chip">AI Leader of Tomorrow</span>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Additional Skills</h2>
+    <div class="chip-list">
+      <span class="chip">Presentation Skills</span>
+      <span class="chip">Project Management</span>
+      <span class="chip">Teamwork &amp; Collaboration</span>
+      <span class="chip">Adaptability</span>
+      <span class="chip">Organizational Skills</span>
+      <span class="chip">Creative Problem-Solving</span>
+      <span class="chip">Business Communication</span>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
